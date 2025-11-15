@@ -1,0 +1,42 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 61a70aa5106072644bf55d3583b19e9c, type: 3}
+  m_Name: Stage0
+  m_EditorClassIdentifier: Assembly-CSharp::Stage
+  stageBackgroundColor: {r: 0.53290176, g: 0.9622642, b: 0.17248121, a: 1}
+  stageLevelPartColor: {r: 1, g: 0.3882353, b: 0.2784314, a: 1}
+  stageBallColor: {r: 0, g: 0, b: 1, a: 1}
+  levels:
+  - partCount: 9
+    deathPartCount: 1
+  - partCount: 10
+    deathPartCount: 2
+  - partCount: 9
+    deathPartCount: 3
+  - partCount: 5
+    deathPartCount: 5
+  - partCount: 9
+    deathPartCount: 2
+  - partCount: 10
+    deathPartCount: 3
+  - partCount: 11
+    deathPartCount: 1
+  - partCount: 7
+    deathPartCount: 2
+  - partCount: 9
+    deathPartCount: 5
+  - partCount: 10
+    deathPartCount: 3
+  - partCount: 7
+    deathPartCount: 2
+  - partCount: 9
+    deathPartCount: 1
